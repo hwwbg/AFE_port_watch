@@ -7593,8 +7593,8 @@
       "iso3": "AGO",
       "record_count_by_year": {
         "2024": 4392,
-        "2025": 4380,
-        "2026": 4224
+        "2025": 0,
+        "2026": 0
       }
     },
     "Botswana": {
@@ -15207,9 +15207,9 @@
       },
       "iso3": "COM",
       "record_count_by_year": {
-        "2024": 732,
-        "2025": 730,
-        "2026": 704
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "Congo, Dem. Rep.": {
@@ -22804,9 +22804,9 @@
       },
       "iso3": "COD",
       "record_count_by_year": {
-        "2024": 2196,
-        "2025": 2190,
-        "2026": 2112
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "Eritrea": {
@@ -30401,9 +30401,9 @@
       },
       "iso3": "ERI",
       "record_count_by_year": {
-        "2024": 366,
-        "2025": 365,
-        "2026": 352
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "Eswatini": {
@@ -38016,9 +38016,9 @@
       },
       "iso3": "KEN",
       "record_count_by_year": {
-        "2024": 732,
-        "2025": 730,
-        "2026": 704
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "Lesotho": {
@@ -45622,9 +45622,9 @@
       },
       "iso3": "MDG",
       "record_count_by_year": {
-        "2024": 2196,
-        "2025": 2190,
-        "2026": 2112
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "Malawi": {
@@ -53228,9 +53228,9 @@
       },
       "iso3": "MUS",
       "record_count_by_year": {
-        "2024": 366,
-        "2025": 365,
-        "2026": 352
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "Mozambique": {
@@ -60825,9 +60825,9 @@
       },
       "iso3": "MOZ",
       "record_count_by_year": {
-        "2024": 1830,
-        "2025": 1825,
-        "2026": 1760
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "Namibia": {
@@ -68422,9 +68422,9 @@
       },
       "iso3": "NAM",
       "record_count_by_year": {
-        "2024": 732,
-        "2025": 730,
-        "2026": 704
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "Rwanda": {
@@ -76028,9 +76028,9 @@
       },
       "iso3": "SYC",
       "record_count_by_year": {
-        "2024": 366,
-        "2025": 365,
-        "2026": 352
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "Somalia": {
@@ -83625,9 +83625,9 @@
       },
       "iso3": "SOM",
       "record_count_by_year": {
-        "2024": 1830,
-        "2025": 1825,
-        "2026": 1760
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "South Africa": {
@@ -91222,9 +91222,9 @@
       },
       "iso3": "ZAF",
       "record_count_by_year": {
-        "2024": 2928,
-        "2025": 2920,
-        "2026": 2816
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "South Sudan": {
@@ -98828,9 +98828,9 @@
       },
       "iso3": "SDN",
       "record_count_by_year": {
-        "2024": 1098,
-        "2025": 1095,
-        "2026": 1056
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "Tanzania": {
@@ -106425,9 +106425,9 @@
       },
       "iso3": "TZA",
       "record_count_by_year": {
-        "2024": 1464,
-        "2025": 1460,
-        "2026": 1408
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
       }
     },
     "Uganda": {
@@ -106459,26 +106459,100 @@
     }
   },
   "errors": {
+    "Angola 2025": "ArcGIS error for AGO Angola - Offshore Oil Terminal 1 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6130 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Angola 2026": "ArcGIS error for AGO 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6139 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
     "Botswana": "No records returned for any requested year",
+    "Botswana 2024": "ArcGIS error for BWA 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6056 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Botswana 2025": "ArcGIS error for BWA 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6073 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Botswana 2026": "ArcGIS error for BWA 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6088 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
     "Burundi": "No records returned for any requested year",
+    "Burundi 2024": "ArcGIS error for BDI 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6093 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Burundi 2025": "ArcGIS error for BDI 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6099 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Burundi 2026": "ArcGIS error for BDI 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6108 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Comoros 2024": "ArcGIS error for COM 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6126 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Comoros 2025": "ArcGIS error for COM 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6135 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Comoros 2026": "ArcGIS error for COM 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6153 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Congo, Dem. Rep. 2024": "ArcGIS error for COD 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6162 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Congo, Dem. Rep. 2025": "ArcGIS error for COD 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6168 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Congo, Dem. Rep. 2026": "ArcGIS error for COD 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6183 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Eritrea 2024": "ArcGIS error for ERI 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6198 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Eritrea 2025": "ArcGIS error for ERI 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6116 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Eritrea 2026": "ArcGIS error for ERI 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6126 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
     "Eswatini": "No records returned for any requested year",
+    "Eswatini 2024": "ArcGIS error for SWZ 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6144 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Eswatini 2025": "ArcGIS error for SWZ 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6150 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Eswatini 2026": "ArcGIS error for SWZ 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6165 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
     "Ethiopia": "No records returned for any requested year",
+    "Ethiopia 2024": "ArcGIS error for ETH 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6186 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Ethiopia 2025": "ArcGIS error for ETH 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6189 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Ethiopia 2026": "ArcGIS error for ETH 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6189 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Kenya 2024": "ArcGIS error for KEN 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6210 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Kenya 2025": "ArcGIS error for KEN 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6219 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Kenya 2026": "ArcGIS error for KEN 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6222 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
     "Lesotho": "No records returned for any requested year",
+    "Lesotho 2024": "ArcGIS error for LSO 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6252 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Lesotho 2025": "ArcGIS error for LSO 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6269 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Lesotho 2026": "ArcGIS error for LSO 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6281 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Madagascar 2024": "ArcGIS error for MDG 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6286 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Madagascar 2025": "ArcGIS error for MDG 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6208 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Madagascar 2026": "ArcGIS error for MDG 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6220 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
     "Malawi": "No records returned for any requested year",
+    "Malawi 2024": "ArcGIS error for MWI 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6229 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Malawi 2025": "ArcGIS error for MWI 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6243 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Malawi 2026": "ArcGIS error for MWI 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6258 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Mauritius 2024": "ArcGIS error for MUS 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6273 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Mauritius 2025": "ArcGIS error for MUS 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6294 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Mauritius 2026": "ArcGIS error for MUS 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6300 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Mozambique 2024": "ArcGIS error for MOZ 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6330 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Mozambique 2025": "ArcGIS error for MOZ 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6333 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Mozambique 2026": "ArcGIS error for MOZ 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6351 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Namibia 2024": "ArcGIS error for NAM 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6365 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Namibia 2025": "ArcGIS error for NAM 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6379 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Namibia 2026": "ArcGIS error for NAM 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6394 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
     "Rwanda": "No records returned for any requested year",
+    "Rwanda 2024": "ArcGIS error for RWA 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6321 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Rwanda 2025": "ArcGIS error for RWA 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6327 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Rwanda 2026": "ArcGIS error for RWA 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6354 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Seychelles 2024": "ArcGIS error for SYC 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6372 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Seychelles 2025": "ArcGIS error for SYC 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6395 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Seychelles 2026": "ArcGIS error for SYC 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6405 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Somalia 2024": "ArcGIS error for SOM 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6417 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Somalia 2025": "ArcGIS error for SOM 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6438 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Somalia 2026": "ArcGIS error for SOM 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6450 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "South Africa 2024": "ArcGIS error for ZAF 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6477 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "South Africa 2025": "ArcGIS error for ZAF 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6492 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "South Africa 2026": "ArcGIS error for ZAF 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6507 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
     "South Sudan": "No records returned for any requested year",
+    "South Sudan 2024": "ArcGIS error for SSD 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6528 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "South Sudan 2025": "ArcGIS error for SSD 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6543 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "South Sudan 2026": "ArcGIS error for SSD 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6458 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Sudan 2024": "ArcGIS error for SDN 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6476 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Sudan 2025": "ArcGIS error for SDN 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6488 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Sudan 2026": "ArcGIS error for SDN 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6509 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Tanzania 2024": "ArcGIS error for TZA 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6521 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Tanzania 2025": "ArcGIS error for TZA 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6539 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Tanzania 2026": "ArcGIS error for TZA 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6554 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
     "Uganda": "No records returned for any requested year",
+    "Uganda 2024": "ArcGIS error for UGA 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6566 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Uganda 2025": "ArcGIS error for UGA 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6584 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Uganda 2026": "ArcGIS error for UGA 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6605 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
     "Zambia": "No records returned for any requested year",
-    "Zimbabwe": "No records returned for any requested year"
+    "Zambia 2024": "ArcGIS error for ZMB 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6620 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Zambia 2025": "ArcGIS error for ZMB 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6640 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Zambia 2026": "ArcGIS error for ZMB 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6661 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Zimbabwe": "No records returned for any requested year",
+    "Zimbabwe 2024": "ArcGIS error for ZWE 2024: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6676 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Zimbabwe 2025": "ArcGIS error for ZWE 2025: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6691 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}",
+    "Zimbabwe 2026": "ArcGIS error for ZWE 2026: {'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (6606 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
   },
-  "last_updated_utc": "2026-12-26T13:55:54+00:00",
+  "last_updated_utc": "2026-12-27T13:38:26+00:00",
   "max_year": 2026,
   "min_year": 2024,
   "source": "ArcGIS Daily_Ports_Data FeatureServer",
   "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Ports_Data/FeatureServer/0/query",
   "total_countries": 25,
   "total_records": 15162,
-  "total_records_raw": 62814,
+  "total_records_raw": 4392,
   "years": [
     2024,
     2025,
